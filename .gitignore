@@ -46,3 +46,7 @@ terraform.rc
 # Saved plan files (used by the CI workflows)
 *.tfplan
 tfplan
+
+
+# Backend config with real bucket name (contains account ID)
+backend.hcl
